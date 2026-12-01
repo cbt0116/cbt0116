@@ -6,7 +6,6 @@ I build and explore software projects at the intersection of **Python developmen
 - 🐍 **Python:** scripting, APIs, data handling, and blockchain tooling
 - ◈ **Solidity & EVM:** smart-contract fundamentals and token standards
 - 🔗 **Web3:** on-chain data, event indexing, and DeFi-related tools
-- 🧪 **Learning in public:** testing ideas, improving code, and documenting limitations
 
 ## Featured projects
 
