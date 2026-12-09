@@ -22,13 +22,13 @@ I build and explore software projects at the intersection of **Python developmen
 
 ## Technical Skills
 
-**Programming Languages:** Python, Solidity, C++
-**GPU Computing:** CUDA, GPU Acceleration, Parallel Computing
-**AI & Software Engineering:** AI Agent Development, Tool Integration, System Architecture, Performance Optimization
-**Blockchain & Web3:** Smart Contracts, Ethereum, Web3 Infrastructure
-**Development:** Git, GitHub, Testing, Debugging**
-**Ecosystem:** Ethereum, EVM, ERC-20, web3.py  
-**Tools & concepts:** REST APIs, SQLite, pytest, smart-contract testing, blockchain event indexing
+-**Programming Languages:** Python, Solidity, C++
+-**GPU Computing:** CUDA, GPU Acceleration, Parallel Computing
+-**AI & Software Engineering:** AI Agent Development, Tool Integration, System Architecture, Performance Optimization
+-**Blockchain & Web3:** Smart Contracts, Ethereum, Web3 Infrastructure
+-**Development:** Git, GitHub, Testing, Debugging**
+-**Ecosystem:** Ethereum, EVM, ERC-20, web3.py  
+-**Tools & concepts:** REST APIs, SQLite, pytest, smart-contract testing, blockchain event indexing
 
 ## What I'm focusing on
 
