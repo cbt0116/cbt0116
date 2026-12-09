@@ -20,9 +20,13 @@ I build and explore software projects at the intersection of **Python developmen
 
 > These repositories are learning projects and prototypes, not audited or production-ready financial or custody systems. Please read each project's README for its scope and limitations.
 
-## Technologies & topics
+## Technical Skills
 
-**Languages:** Python, Solidity  
+**Programming Languages:** Python, Solidity, C++
+**GPU Computing:** CUDA, GPU Acceleration, Parallel Computing
+**AI & Software Engineering:** AI Agent Development, Tool Integration, System Architecture, Performance Optimization
+**Blockchain & Web3:** Smart Contracts, Ethereum, Web3 Infrastructure
+**Development:** Git, GitHub, Testing, Debugging**
 **Ecosystem:** Ethereum, EVM, ERC-20, web3.py  
 **Tools & concepts:** REST APIs, SQLite, pytest, smart-contract testing, blockchain event indexing
 
