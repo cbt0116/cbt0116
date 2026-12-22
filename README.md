@@ -1,4 +1,4 @@
-# AI Engineer | Scrapper 
+# AI Engineer | Software Developer 
 ### C/C++ • Python • Solidity • Web3
 
 I build and explore software projects at the intersection of **Python development, blockchain infrastructure, and EVM smart contracts**. My GitHub is where I document practical experiments, prototypes, and what I'm learning along the way.
